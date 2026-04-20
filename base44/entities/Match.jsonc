@@ -1,0 +1,98 @@
+{
+  "name": "Match",
+  "type": "object",
+  "properties": {
+    "home_team": {
+      "type": "string"
+    },
+    "away_team": {
+      "type": "string"
+    },
+    "league": {
+      "type": "string"
+    },
+    "match_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "match_context": {
+      "type": "string"
+    },
+    "home_logo": {
+      "type": "string"
+    },
+    "away_logo": {
+      "type": "string"
+    },
+    "league_logo": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "analyzing",
+        "completed"
+      ]
+    },
+    "step1_data": {
+      "type": "object"
+    },
+    "step2_data": {
+      "type": "object"
+    },
+    "step3_data": {
+      "type": "object"
+    },
+    "step4_data": {
+      "type": "object"
+    },
+    "step5_data": {
+      "type": "object"
+    },
+    "step6_data": {
+      "type": "object"
+    },
+    "step1_score": {
+      "type": "number"
+    },
+    "step2_score": {
+      "type": "number"
+    },
+    "step3_score": {
+      "type": "number"
+    },
+    "step4_score": {
+      "type": "number"
+    },
+    "step5_score": {
+      "type": "number"
+    },
+    "weighted_score": {
+      "type": "number"
+    },
+    "final_decision": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "rejected"
+      ]
+    },
+    "confidence_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "very_high"
+      ]
+    },
+    "bet_builder": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": []
+}

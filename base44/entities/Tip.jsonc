@@ -1,0 +1,49 @@
+{
+  "name": "Tip",
+  "type": "object",
+  "properties": {
+    "match_id": {
+      "type": "string"
+    },
+    "match_label": {
+      "type": "string"
+    },
+    "market": {
+      "type": "string"
+    },
+    "selection": {
+      "type": "string"
+    },
+    "odds": {
+      "type": "number"
+    },
+    "ev": {
+      "type": "number"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "very_high"
+      ]
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "win",
+        "loss",
+        "void"
+      ]
+    },
+    "stake": {
+      "type": "number"
+    },
+    "profit_loss": {
+      "type": "number"
+    }
+  },
+  "required": []
+}
